@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 jobs:
-  # JOB 1 — Запуск автотестов
+
   run-tests:
     runs-on: ubuntu-24.04
     env:
